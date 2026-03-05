@@ -1,0 +1,33 @@
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Local env and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Rust / Stylus artifacts
+**/target/
+**/*.dSYM/
+
+# Foundry artifacts and local dependencies
+contracts/cache/
+contracts/out/
+contracts/broadcast/
+contracts/lib/
+
+# Node / Bun artifacts
+server/node_modules/
+server/test-results/
+server/playwright-report/
+server/coverage/
+server/.bun/
+server/*.tsbuildinfo
+server/src/web/app.js
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
